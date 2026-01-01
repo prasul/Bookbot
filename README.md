@@ -1,2 +1,3 @@
-# Bookbot
-Book bot created with python
+# bookbot
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
